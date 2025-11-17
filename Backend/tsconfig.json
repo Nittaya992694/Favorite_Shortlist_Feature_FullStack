@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    /* 1. Project Configuration */
+    "target": "es2020",                         /* กำหนดเป้าหมายของโค้ด JS ที่คอมไพล์ */
+    "module": "commonjs",                       /* กำหนดรูปแบบ Module Output (ใช้ commonjs สำหรับ Node.js/Express) */
+    "rootDir": "./src",                         /* กำหนดโฟลเดอร์ที่เก็บโค้ด TS */
+    "outDir": "./dist",                         /* กำหนดโฟลเดอร์ที่เก็บโค้ด JS ที่คอมไพล์ */
+    "esModuleInterop": true,                    /* แก้ไขปัญหา TS1259: อนุญาตให้ Import แบบใหม่ (import express from 'express') ได้ */
+    "forceConsistentCasingInFileNames": true,   /* บังคับการใช้ชื่อไฟล์ที่สอดคล้องกัน */
+    
+    /* 2. Module Resolution */
+    "moduleResolution": "node",                 /* สำคัญ: ใช้ Logic การ Resolve Module แบบ Node.js */
+
+    /* 3. Type Checking */
+    "strict": true,                             /* เปิดใช้งานโหมดตรวจสอบความเข้มงวดทั้งหมด */
+    "skipLibCheck": true                        /* ข้ามการตรวจสอบ Type ของไฟล์ Library ใน node_modules (ช่วยเพิ่มความเร็ว) */
+  }
+}
